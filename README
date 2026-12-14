@@ -10,5 +10,7 @@ their own terms:
   gadget_bargraph/nv.d3.js, .css    NVD3, copyright Novus Partners, Inc., under
                                     the terms in gadget_bargraph/LICENSE-nvd3.md
 
-The line chart in mobile_vs_desktop_linechart follows an example by somebody else,
-http://bl.ocks.org/1166403, as its source says. Both charts load D3 from d3js.org.
+Two charts follow examples by other people: the line chart in
+mobile_vs_desktop_linechart follows http://bl.ocks.org/1166403, as its source says,
+and gadget_bargraph/discreteBar.js looks like NVD3's own example of a discrete bar
+chart with other data. Both charts load D3 from d3js.org.
