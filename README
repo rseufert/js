@@ -1,1 +1,22 @@
 words
+
+Licence
+-------
+
+MIT, in LICENSE, except for these files, which are other people's and stay under
+their own terms:
+
+  riffwave/riffwave.js              RIFFWAVE.js by Pedro Ladaria, public domain
+  gadget_bargraph/nv.d3.js, .css    NVD3, copyright Novus Partners, Inc., under
+                                    the terms in gadget_bargraph/LICENSE-nvd3.md
+
+The source of these figures is not known, so no licence is given for them here. Do
+not reuse them on the strength of this one:
+
+  gadget_bargraph/data.csv, and the same figures in discreteBar.js
+  mobile_vs_desktop_linechart/PC_Shipments_by_Region_and_Form_Factor.csv
+
+Two charts follow examples by other people: the line chart in
+mobile_vs_desktop_linechart follows http://bl.ocks.org/1166403, as its source says,
+and gadget_bargraph/discreteBar.js looks like NVD3's own example of a discrete bar
+chart with other data. Both charts load D3 from d3js.org.
