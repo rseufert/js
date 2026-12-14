@@ -95,7 +95,7 @@
             if (searchResult === -1) {
                 document.getElementById("found").innerHTML = "";
                 document.getElementById("not_found").innerHTML = "Sorry, the number you are looking for is not in the array.";
-                document.getElementById("i").innerHTML = "<img src='i' />";
+                document.getElementById("i").innerHTML = "<img src='not_found.svg' width='436' height='244' alt='' />";
             } else {
                 document.getElementById("not_found").innerHTML = "";
                 document.getElementById("i").innerHTML = "";
